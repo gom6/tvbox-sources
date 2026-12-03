@@ -2,13 +2,6 @@
   "http://xhztv.top/4k.json": {
     "samples": [
       {
-        "ts": "11-28 05:47",
-        "connect": 100.4,
-        "ttfb": 53.6,
-        "total": 154.0,
-        "size": 4096
-      },
-      {
         "ts": "11-29 04:55",
         "connect": 162.2,
         "ttfb": 48.2,
@@ -35,18 +28,18 @@
         "ttfb": 16.7,
         "total": 149.5,
         "size": 4096
+      },
+      {
+        "ts": "12-03 23:08",
+        "connect": 221.7,
+        "ttfb": 52.6,
+        "total": 274.2,
+        "size": 2856
       }
     ]
   },
   "http://xhztv.top/xhz/": {
     "samples": [
-      {
-        "ts": "11-28 05:47",
-        "connect": 101.8,
-        "ttfb": 53.5,
-        "total": 155.3,
-        "size": 2856
-      },
       {
         "ts": "11-29 04:55",
         "connect": 163.1,
@@ -74,18 +67,18 @@
         "ttfb": 17.1,
         "total": 148.3,
         "size": 2856
+      },
+      {
+        "ts": "12-03 23:08",
+        "connect": 218.3,
+        "ttfb": 52.8,
+        "total": 271.0,
+        "size": 1428
       }
     ]
   },
   "https://raw.liucn.cc/box/m.json": {
     "samples": [
-      {
-        "ts": "11-28 05:47",
-        "connect": 184.5,
-        "ttfb": 36.1,
-        "total": 220.6,
-        "size": 684
-      },
       {
         "ts": "11-29 04:55",
         "connect": 167.9,
@@ -113,18 +106,18 @@
         "ttfb": 29.3,
         "total": 217.8,
         "size": 680
+      },
+      {
+        "ts": "12-03 23:08",
+        "connect": 259.2,
+        "ttfb": 44.8,
+        "total": 304.0,
+        "size": 703
       }
     ]
   },
   "https://szyyds.cn/tv/x.json": {
     "samples": [
-      {
-        "ts": "11-28 05:47",
-        "connect": 977.2,
-        "ttfb": 1715.5,
-        "total": 2692.7,
-        "size": 4096
-      },
       {
         "ts": "11-29 04:55",
         "connect": 645.1,
@@ -152,18 +145,18 @@
         "ttfb": 636.9,
         "total": 1479.2,
         "size": 4096
+      },
+      {
+        "ts": "12-03 23:08",
+        "connect": 1024.1,
+        "ttfb": 803.1,
+        "total": 1827.2,
+        "size": 4096
       }
     ]
   },
   "https://6800.kstore.vip/fish.json": {
     "samples": [
-      {
-        "ts": "11-28 05:47",
-        "connect": 893.2,
-        "ttfb": 203.0,
-        "total": 1096.2,
-        "size": 2977
-      },
       {
         "ts": "11-29 04:55",
         "connect": 385.5,
@@ -191,18 +184,18 @@
         "ttfb": 104.3,
         "total": 641.5,
         "size": 2977
+      },
+      {
+        "ts": "12-03 23:08",
+        "connect": 741.3,
+        "ttfb": 228.7,
+        "total": 970.0,
+        "size": 1529
       }
     ]
   },
   "https://jinenge.us.kg/app/tvbox/tvbox.json": {
     "samples": [
-      {
-        "ts": "11-28 05:47",
-        "connect": 454.7,
-        "ttfb": 731.6,
-        "total": 1186.3,
-        "size": 4096
-      },
       {
         "ts": "11-29 04:55",
         "connect": 460.4,
@@ -229,6 +222,13 @@
         "connect": 395.0,
         "ttfb": 551.1,
         "total": 946.1,
+        "size": 4096
+      },
+      {
+        "ts": "12-03 23:08",
+        "connect": 439.2,
+        "ttfb": 715.8,
+        "total": 1155.0,
         "size": 4096
       }
     ]
@@ -314,13 +314,6 @@
   "https://cdn.jsdelivr.net/gh/2hacc/TVBox@main/oktv.json": {
     "samples": [
       {
-        "ts": "11-28 05:47",
-        "connect": 16.6,
-        "ttfb": 7.9,
-        "total": 24.5,
-        "size": 737
-      },
-      {
         "ts": "11-29 04:55",
         "connect": 20.5,
         "ttfb": 149.7,
@@ -346,6 +339,13 @@
         "connect": 19.3,
         "ttfb": 327.2,
         "total": 346.5,
+        "size": 738
+      },
+      {
+        "ts": "12-03 23:08",
+        "connect": 31.9,
+        "ttfb": 215.3,
+        "total": 247.2,
         "size": 738
       }
     ]
@@ -431,13 +431,6 @@
   "https://ztha.top/TVBox/GYCK.json": {
     "samples": [
       {
-        "ts": "11-28 05:47",
-        "connect": 541.7,
-        "ttfb": 738.8,
-        "total": 1280.5,
-        "size": 3811
-      },
-      {
         "ts": "11-29 04:55",
         "connect": 461.1,
         "ttfb": 661.8,
@@ -464,18 +457,18 @@
         "ttfb": 635.8,
         "total": 1106.7,
         "size": 3811
+      },
+      {
+        "ts": "12-03 23:08",
+        "connect": 972.0,
+        "ttfb": 747.8,
+        "total": 1719.8,
+        "size": 3811
       }
     ]
   },
   "https://cdn09022024.gitlink.org.cn/api/v1/repos/xxooo/in/raw/in.bmp": {
     "samples": [
-      {
-        "ts": "11-28 05:47",
-        "connect": 626.2,
-        "ttfb": 1023.6,
-        "total": 1649.8,
-        "size": 4096
-      },
       {
         "ts": "11-29 04:55",
         "connect": 492.6,
@@ -502,6 +495,13 @@
         "connect": 823.9,
         "ttfb": 876.8,
         "total": 1700.7,
+        "size": 4096
+      },
+      {
+        "ts": "12-03 23:08",
+        "connect": 593.8,
+        "ttfb": 1009.0,
+        "total": 1602.9,
         "size": 4096
       }
     ]
@@ -573,13 +573,6 @@
   "http://xhztv.top/dc": {
     "samples": [
       {
-        "ts": "11-28 05:47",
-        "connect": 63.1,
-        "ttfb": 53.3,
-        "total": 116.4,
-        "size": 491
-      },
-      {
         "ts": "11-29 04:55",
         "connect": 129.8,
         "ttfb": 47.2,
@@ -606,18 +599,18 @@
         "ttfb": 17.2,
         "total": 108.3,
         "size": 491
+      },
+      {
+        "ts": "12-03 23:08",
+        "connect": 75.3,
+        "ttfb": 51.9,
+        "total": 127.3,
+        "size": 491
       }
     ]
   },
   "http://xmbjm.fh4u.org/dc.txt": {
     "samples": [
-      {
-        "ts": "11-28 05:47",
-        "connect": 488.6,
-        "ttfb": 97.3,
-        "total": 585.9,
-        "size": 4096
-      },
       {
         "ts": "11-29 04:55",
         "connect": 220.0,
@@ -645,18 +638,18 @@
         "ttfb": 141.9,
         "total": 469.9,
         "size": 4096
+      },
+      {
+        "ts": "12-03 23:08",
+        "connect": 310.3,
+        "ttfb": 109.9,
+        "total": 420.2,
+        "size": 2856
       }
     ]
   },
   "https://fastly.jsdelivr.net/gh/gaotianliuyun/gao@master/js.json": {
     "samples": [
-      {
-        "ts": "11-28 05:47",
-        "connect": 27.3,
-        "ttfb": 200.9,
-        "total": 228.3,
-        "size": 739
-      },
       {
         "ts": "11-29 04:55",
         "connect": 79.0,
@@ -684,18 +677,18 @@
         "ttfb": 330.2,
         "total": 368.2,
         "size": 740
+      },
+      {
+        "ts": "12-03 23:08",
+        "connect": 37.6,
+        "ttfb": 211.9,
+        "total": 249.5,
+        "size": 740
       }
     ]
   },
   "http://home.jundie.top:81/top98.json": {
     "samples": [
-      {
-        "ts": "11-28 05:47",
-        "connect": 753.3,
-        "ttfb": 269.1,
-        "total": 1022.4,
-        "size": 4096
-      },
       {
         "ts": "11-29 04:55",
         "connect": 677.7,
@@ -723,18 +716,18 @@
         "ttfb": 227.3,
         "total": 732.1,
         "size": 2856
+      },
+      {
+        "ts": "12-03 23:08",
+        "connect": 756.5,
+        "ttfb": 259.4,
+        "total": 1015.9,
+        "size": 4096
       }
     ]
   },
   "https://gitlab.com/duomv/dzhipy/-/raw/main/index.json": {
     "samples": [
-      {
-        "ts": "11-28 05:47",
-        "connect": 12.1,
-        "ttfb": 219.8,
-        "total": 231.9,
-        "size": 4107
-      },
       {
         "ts": "11-29 04:55",
         "connect": 38.7,
@@ -762,18 +755,18 @@
         "ttfb": 319.6,
         "total": 340.3,
         "size": 4107
+      },
+      {
+        "ts": "12-03 23:08",
+        "connect": 19.2,
+        "ttfb": 266.3,
+        "total": 285.6,
+        "size": 4107
       }
     ]
   },
   "http://fmys.top/fmys.json": {
     "samples": [
-      {
-        "ts": "11-28 05:47",
-        "connect": 482.8,
-        "ttfb": 212.4,
-        "total": 695.2,
-        "size": 644
-      },
       {
         "ts": "11-29 04:55",
         "connect": 632.6,
@@ -801,18 +794,18 @@
         "ttfb": 181.9,
         "total": 642.5,
         "size": 396
+      },
+      {
+        "ts": "12-03 23:08",
+        "connect": 488.2,
+        "ttfb": 215.6,
+        "total": 703.7,
+        "size": 396
       }
     ]
   },
   "https://9280.kstore.vip/newwex.json": {
     "samples": [
-      {
-        "ts": "11-28 05:47",
-        "connect": 160.6,
-        "ttfb": 171.4,
-        "total": 332.0,
-        "size": 3000
-      },
       {
         "ts": "11-29 04:55",
         "connect": 373.8,
@@ -840,6 +833,13 @@
         "ttfb": 68.5,
         "total": 286.4,
         "size": 4096
+      },
+      {
+        "ts": "12-03 23:08",
+        "connect": 1047.4,
+        "ttfb": 243.1,
+        "total": 1290.5,
+        "size": 2977
       }
     ]
   }
